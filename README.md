@@ -56,6 +56,7 @@ Collection of LeetCode questions to ace the coding interview!!
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1657-determine-if-two-strings-are-close](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1657-determine-if-two-strings-are-close/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/elios404/leetcode-practice/tree/main/1768-merge-strings-alternately/) | Easy |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/elios404/leetcode-practice/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -144,6 +145,7 @@ Collection of LeetCode questions to ace the coding interview!!
 | [0649-dota2-senate](https://github.com/elios404/leetcode-practice/tree/main/0649-dota2-senate/) | Medium |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 | [1764-form-array-by-concatenating-subarrays-of-another-array](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1764-form-array-by-concatenating-subarrays-of-another-array/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/elios404/leetcode-practice/tree/main/2542-maximum-subsequence-score/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -171,6 +173,7 @@ Collection of LeetCode questions to ace the coding interview!!
 | [1143-longest-common-subsequence](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1143-longest-common-subsequence/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
