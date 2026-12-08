@@ -1,5 +1,3 @@
-import math
-
 class Solution:
     def minimumAverageDifference(self, nums: list[int]) -> int:
         if not nums:
@@ -15,8 +13,8 @@ class Solution:
             left_cnt += 1
             right -= nums[i]
             right_cnt -= 1
-            left_avg = math.floor(left / left_cnt)
-            right_avg = 0 if right_cnt == 0 else math.floor(right / right_cnt)
+            left_avg = left // left_cnt
+            right_avg = 0 if right_cnt == 0 else right // right_cnt
             avg_diff = abs(left_avg - right_avg)
             if min_avg_diff > avg_diff:
                 min_avg_diff = avg_diff
