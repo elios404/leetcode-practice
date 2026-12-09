@@ -11,7 +11,7 @@ class Solution:
 
         # O(k): 1000
         for old, new in mappings:
-            if old in sub_dict and new not in sub_dict[old]:
+            if old in sub_dict:
                 sub_dict[old].add(new)
         
         # O((n-m+1) * m)
