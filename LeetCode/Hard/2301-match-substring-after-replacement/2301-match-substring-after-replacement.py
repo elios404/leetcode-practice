@@ -15,14 +15,11 @@ class Solution:
                 sub_dict[old].add(new)
         
         # O((n-m+1) * m)
-        sub_idx = 0
         for i in range((len(s)-len(sub)+1)):
             for j in range(len(sub)):
                 if s[i+j] not in sub_dict[sub[j]]:
                     break
-                sub_idx += 1
-            if sub_idx == len(sub):
+            else:
                 return True
-            sub_idx = 0
                 
         return False
