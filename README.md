@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview!!
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2462-total-cost-to-hire-k-workers](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/2462-total-cost-to-hire-k-workers/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/3983-subsequence-after-one-replacement/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -59,6 +60,7 @@ Collection of LeetCode questions to ace the coding interview!!
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Hard/2301-match-substring-after-replacement/) | Hard |
 | [2390-removing-stars-from-a-string](https://github.com/elios404/leetcode-practice/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/3983-subsequence-after-one-replacement/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
