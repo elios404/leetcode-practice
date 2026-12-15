@@ -132,6 +132,7 @@ Collection of LeetCode questions to ace the coding interview!!
 | [1732-find-the-highest-altitude](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Easy/1732-find-the-highest-altitude/) | Easy |
 | [1764-form-array-by-concatenating-subarrays-of-another-array](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1764-form-array-by-concatenating-subarrays-of-another-array/) | Medium |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1926-nearest-exit-from-entrance-in-maze/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2215-find-the-difference-of-two-arrays](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Easy/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2256-minimum-average-difference](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
@@ -283,6 +284,7 @@ Collection of LeetCode questions to ace the coding interview!!
 | [0909-snakes-and-ladders](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/0909-snakes-and-ladders/) | Medium |
 | [0994-rotting-oranges](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/0994-rotting-oranges/) | Medium |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1926-nearest-exit-from-entrance-in-maze/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/elios404/leetcode-practice/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -364,6 +366,7 @@ Collection of LeetCode questions to ace the coding interview!!
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -387,6 +390,7 @@ Collection of LeetCode questions to ace the coding interview!!
 | [1448-count-good-nodes-in-binary-tree](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1926-nearest-exit-from-entrance-in-maze/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
