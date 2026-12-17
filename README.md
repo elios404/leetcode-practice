@@ -143,6 +143,7 @@ Collection of LeetCode questions to ace the coding interview!!
 | [2542-maximum-subsequence-score](https://github.com/elios404/leetcode-practice/tree/main/2542-maximum-subsequence-score/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -528,4 +529,8 @@ Collection of LeetCode questions to ace the coding interview!!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/0056-merge-intervals/) | Medium |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/elios404/leetcode-practice/tree/main/LeetCode/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 <!---LeetCode Topics End-->
